@@ -71,7 +71,7 @@ export default function HeroSection({ onSideChange }) {
         {/* ================= BUTTONS ================= */}
         <div className="mt-20 flex w-full max-w-[500px]  items-center justify-center  md:gap-4 flex-row ">
           {/* LADKE */}
-          <button
+          {/* <button
             type="button"
             data-side-song
             onClick={(event) => selectSide("ladke", event)}
@@ -97,7 +97,7 @@ export default function HeroSection({ onSideChange }) {
               Groom Side
             </span>
 
-            {/* Right Arrow */}
+
             <svg
               className="h-4 w-4 shrink-0 text-[#9B782F]"
               viewBox="0 0 24 24"
@@ -107,7 +107,7 @@ export default function HeroSection({ onSideChange }) {
             >
               <path d="m9 5 7 7-7 7" />
             </svg>
-          </button>
+          </button> */}
 
           {/* LADKI */}
           <button
@@ -149,7 +149,7 @@ export default function HeroSection({ onSideChange }) {
         {/* ================= CHOOSE TEXT ================= */}
         <div className="mt-4 text-center sm:mt-16 md:mt-10 mb-24">
           <p className="text-[15px] text-[#F6F0E4] md:text-2xl font-cormorant-garamond tracking-widest">
-            PLEASE CHOOSE ONE TO CONTINUE
+            PLEASE CLICK TO CONTINUE
           </p>
         </div>
 
