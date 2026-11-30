@@ -17,7 +17,7 @@ export const metadata= {
   metadataBase: new URL("https://chetanyaandtaanisha-all.vercel.app/"),
 
   openGraph: {
-    title: "Chetanya & Taanisha",
+    title: "Taanisha & Chetanya",
     description: "Join us for a little tradition, a lot of love, and a lifetime of memories.",
     url: "https://chetanyaandtaanisha-all.vercel.app/",
     siteName: "InviteArc",
@@ -26,7 +26,7 @@ export const metadata= {
         url: "/og.jpg",
         width: 1200,
         height: 630,
-        alt: "Chetanya & Taanisha",
+        alt: "Taanisha & Chetanya",
       }, 
     ],
     type: "website",
@@ -35,7 +35,7 @@ export const metadata= {
 
   twitter: {
     card: "summary_large_image",
-    title: "Chetanya & Taanisha",
+    title: "Taanisha & Chetanya",
     description: "Join us for a little tradition, a lot of love, and a lifetime of memories.",
     images: ["/og.jpg"],
   },

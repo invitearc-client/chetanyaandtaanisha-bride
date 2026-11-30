@@ -8,14 +8,12 @@ import BottomNavigation from "../components/BottomNavigation";
 import MarriageCountdown from "../components/MarriageCountdown";
 import ScratchText from "../components/ScratchText";
 
-export default function HeroSection({ onSideChange }) {
+export default function HeroSection() {
   const [revealed, setRevealed] = useState(false);
   const [selectedSide, setSelectedSide] = useState(null);
 
-  const selectSide = (side, event) => {
-    event.stopPropagation();
-    setSelectedSide(side);
-    onSideChange?.(side);
+  const selectSide = () => {
+    setSelectedSide("ladki");
   };
 
   return (
@@ -47,9 +45,7 @@ export default function HeroSection({ onSideChange }) {
             className="w-[80px] sm:w-[65px] md:w-[90px] lg:w-[150px]"
           />
         </div>
-        {/* <p className="text-[17px] md:text-2xl text-[#000] font-cormorant-garamond">
-        Smt. Shashi Gupta w/o Late Shri Jugal Kishore Gupta and Smt. Neelam Malhotra w/o Late Shri Ravinder Kumar Malhotra
-      </p> */}
+      
         {/* ================= WEDDING LOGO ================= */}
         <div className="mt-8 flex flex-col items-center text-center md:mt-18 lg:mt-24">
           <img
@@ -69,51 +65,13 @@ export default function HeroSection({ onSideChange }) {
           )}
         </div>
         {/* ================= BUTTONS ================= */}
-        <div className="mt-20 flex w-full max-w-[500px]  items-center justify-center  md:gap-4 flex-row ">
-          {/* LADKE */}
-          {/* <button
-            type="button"
-            data-side-song
-            onClick={(event) => selectSide("ladke", event)}
-            className={`relative flex items-center justify-between
-  w-full max-w-[195px] md:max-w-[220px] lg:max-w-[250px] px-6 lg:px-11 py-3
-  text-xs tracking-[0.12em] text-[#2B1A12] font-semibold
-  transition-all duration-300
-  w-[195px] md:w-[220px] lg:w-[250px] md:py-3.5 md:text-sm
-  cursor-pointer font-cormorant-garamond
-  bg-[url('/assets/button_bg.png')]
-  bg-contain bg-center bg-no-repeat
-  hover:scale-105
-  ${selectedSide === "ladke" ? "scale-105 shadow-lg" : ""}
-`}
-          >
-            <img
-              src="/assets/ladke_icon.png"
-              alt="Mata Image"
-              className="w-5 shrink-0"
-            />
-
-            <span className="flex-1 text-center font-cormorant-garamond font-semibold tracking-wide pl-1 uppercase">
-              Groom Side
-            </span>
-
-
-            <svg
-              className="h-4 w-4 shrink-0 text-[#9B782F]"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-            >
-              <path d="m9 5 7 7-7 7" />
-            </svg>
-          </button> */}
+        <div className="mt-20 flex w-full max-w-[500px]  items-center justify-center  md:gap-4 flex-row mb-20">
+         
 
           {/* LADKI */}
           <button
             type="button"
-            data-side-song
-            onClick={(event) => selectSide("ladki", event)}
+            onClick={selectSide}
             className={`relative flex items-center justify-between
   w-full max-w-[195px] md:max-w-[220px] lg:max-w-[250px] px-6 lg:px-10 py-3
   text-xs tracking-[0.12em] text-[#2B1A12] font-semibold
@@ -132,7 +90,7 @@ export default function HeroSection({ onSideChange }) {
               className="w-5 shrink-0"
             />
             <span className="flex-1 text-center font-cormorant-garamond font-semibold tracking-wide pl-1 uppercase">
-              Bride Side
+              Click Here
             </span>
 
             <svg
@@ -146,12 +104,7 @@ export default function HeroSection({ onSideChange }) {
             </svg>
           </button>
         </div>
-        {/* ================= CHOOSE TEXT ================= */}
-        <div className="mt-4 text-center sm:mt-16 md:mt-10 mb-24">
-          <p className="text-[15px] text-[#F6F0E4] md:text-2xl font-cormorant-garamond tracking-widest">
-            PLEASE CLICK TO CONTINUE
-          </p>
-        </div>
+       
 
         {/* ================= SELECTED DETAILS ================= */}
         {selectedSide && (
