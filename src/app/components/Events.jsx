@@ -44,7 +44,7 @@ export default function Events() {
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              10:00 AM Onwards
+              10:00 AM onwards
             </p>
 
             <img
@@ -55,8 +55,8 @@ export default function Events() {
 
             <p className="text-[#775A19] jacques-francois-regular text-sm md:text-sm lg:text-base px-4 md:px-0 leading-5 max-w-[650px]">
               Join us for an afternoon of prayers, bhajan & dance, as we seek
-              divine blessings of Mata Rani to commence the Wedding Celebration
-              of Chetanya & Taanisha
+              divine blessings of Mata Rani to commence the Wedding Celebrations
+              of Chetanya & Taanisha.
             </p>
 
             <div className="w-[200px] border-b border-[#E8D1AF] my-3" />
@@ -100,7 +100,7 @@ export default function Events() {
           </p>
 
           <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-            12:00 PM Onwards
+            12:00 PM onwards
           </p>
 
           <img
@@ -143,7 +143,7 @@ export default function Events() {
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              11:00 AM Onwards
+              11:00 AM onwards
             </p>
 
             <img
@@ -199,7 +199,7 @@ export default function Events() {
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              7:00 PM Onwards
+              7:00 PM onwards
             </p>
 
             <img
@@ -365,7 +365,7 @@ export default function Events() {
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              8:00 PM Onwards
+              8:00 PM onwards
             </p>
 
             <img
@@ -423,7 +423,7 @@ export default function Events() {
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              8:00 AM Onwards
+              8:00 AM onwards
             </p>
 
             <img
