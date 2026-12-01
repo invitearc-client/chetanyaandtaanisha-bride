@@ -44,7 +44,7 @@ export default function LadkiEvents() {
               15th January 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
               6:30 PM onwards
             </p>
 
@@ -95,7 +95,7 @@ export default function LadkiEvents() {
               30th January 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
               12:00 PM onwards
             </p>
 
@@ -147,7 +147,7 @@ export default function LadkiEvents() {
               1st Feb 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
               11:00 AM onwards
             </p>
 
@@ -201,7 +201,7 @@ export default function LadkiEvents() {
               1st Feb 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
               7:00 PM onwards
             </p>
 
@@ -290,7 +290,7 @@ export default function LadkiEvents() {
                     Deck
                   </p>
                 </div>
-                <p className="jacques-francois-regular text-[#805719] text-[14px]">
+                <p className="font-cormorant-garamond text-[15px] text-[#805719]">
                   8:00 AM
                 </p>
               </div>
@@ -304,7 +304,7 @@ export default function LadkiEvents() {
                     Maharani Bagh
                   </p>
                 </div>
-                <p className="jacques-francois-regular text-[#805719] text-[14px]">
+                <p className="font-cormorant-garamond text-[15px] text-[#805719]">
                   12:00 PM
                 </p>
               </div>
@@ -318,7 +318,7 @@ export default function LadkiEvents() {
                     Baori
                   </p>
                 </div>
-                <p className="jacques-francois-regular text-[#805719] text-[14px]">
+                <p className="font-cormorant-garamond text-[15px] text-[#805719]">
                   3:00 PM
                 </p>
               </div>
@@ -343,7 +343,7 @@ export default function LadkiEvents() {
           </div>
 
           {/* The Final Bet */}
-          <div className="relative w-full min-h-130 md:min-h-119 lg:min-h-129 flex flex-col bg-[url('/assets/event_bg.webp')] rounded-2xl px-5  md:px-8 bg-no-repeat bg-center bg-[length:100%_100%] justify-center items-center text-center">
+          <div className="relative w-full min-h-135 md:min-h-119 lg:min-h-129 flex flex-col bg-[url('/assets/event_bg.webp')] rounded-2xl px-5  md:px-8 bg-no-repeat bg-center bg-[length:100%_100%] justify-center items-center text-center">
             <img
               src="/assets/final.png"
               alt="Mata Image"
@@ -360,7 +360,7 @@ export default function LadkiEvents() {
               2nd Feb 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
               8:00 PM onwards
             </p>
 
@@ -420,7 +420,7 @@ export default function LadkiEvents() {
               3rd Feb 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
               8:00 AM onwards
             </p>
 
